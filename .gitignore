@@ -1,0 +1,7 @@
+.venv/
+.tmp/
+.env
+.auth/
+__pycache__/
+tests/__pycache__/
+logs/
